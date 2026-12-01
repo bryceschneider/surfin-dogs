@@ -1,2 +1,2 @@
 /*
-  Content-Security-Policy: frame-ancestors https://bryceschneider.com https://www.bryceschneider.com https://*.cargo.site https://ideatown.netlify.app
+  Content-Security-Policy: frame-ancestors 'self' https://bryceschneider.com https://www.bryceschneider.com https://*.cargo.site https://ideatown.netlify.app

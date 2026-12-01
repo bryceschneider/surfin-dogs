@@ -1,0 +1,5 @@
+# Surfin' Dogs is a single self-contained HTML file, so there's nothing to build:
+# Netlify just serves this folder as it is.
+[build]
+  publish = "."
+  command = ""
